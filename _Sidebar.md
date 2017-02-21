@@ -1,4 +1,1 @@
-
-;'
-;
-'
+Pasek boczny
